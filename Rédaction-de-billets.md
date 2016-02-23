@@ -11,3 +11,4 @@ Une classe `photo` est disponible (sur une balise `<img>`). Plus spécifiquement
 ## Idées à ajouter
 * Des notes de bas de page
 * une gallerie de photos 
+* citation
